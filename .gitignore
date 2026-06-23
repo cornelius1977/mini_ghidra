@@ -1,6 +1,8 @@
-venv/
-*.pyc
 __pycache__/
-dist/
+*.pyc
+venv/
+.venv/
 build/
-*.spec
+dist/
+*.deb
+mini-ghidra-*/

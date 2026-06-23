@@ -1,0 +1,12 @@
+{
+  "strings_peligrosos": [
+    {"patron": "base64\\.b64decode|b64decode", "mensaje": "[⚠️] LIVE-UPDATE: Uso de cifrado Base64 detectado (Ofuscación)."},
+    {"patron": "exec\\s*\\(", "mensaje": "[🚨] LIVE-UPDATE CRÍTICO: Intento de inyección de código mediante exec()."},
+    {"patron": "eval\\s*\\(", "mensaje": "[🚨] LIVE-UPDATE CRÍTICO: Intento de evaluación dinámica mediante eval()."}
+  ],
+  "modulos_criticos": {
+    "socket": "[!] LIVE-UPDATE: Módulo 'socket' detectado (Monitoreo de red).",
+    "requests": "[!] LIVE-UPDATE: Uso de 'requests' (Posible exfiltración HTTP).",
+    "os": "[!] LIVE-UPDATE: Manipulación del núcleo del sistema ('os')."
+  }
+}

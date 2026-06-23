@@ -1,0 +1,15 @@
+{
+  "strings_peligrosos": [
+    {"patron": "base64\\.b64decode|b64decode", "mensaje": "[⚠️] DB-FIRMA: Uso de cifrado Base64 detectado (Ofuscación)."},
+    {"patron": "exec\\s*\\(", "mensaje": "[🚨] DB-FIRMA CRÍTICA: Intento de inyección de código mediante exec()."},
+    {"patron": "eval\\s*\\(", "mensaje": "[🚨] DB-FIRMA CRÍTICA: Intento de evaluación dinámica mediante eval()."},
+    {"patron": "rm\\s+-rf", "mensaje": "[🚨] DB-FIRMA CRÍTICA: Presencia de comando de borrado destructivo destructivo Linux."}
+  ],
+  "modulos_criticos": {
+    "socket": "[!] DB-FIRMA: Importación del módulo 'socket' (Monitoreo/Conexión inversa).",
+    "requests": "[!] DB-FIRMA: Uso de 'requests' (Posible exfiltración HTTP).",
+    "urllib": "[!] DB-FIRMA: Uso de 'urllib' (Descarga potencial de payloads externos).",
+    "subprocess": "[⚠️] DB-FIRMA: Módulo 'subprocess' invocado (Persistencia de rootkits o backdoors).",
+    "os": "[!] DB-FIRMA: Manipulación del núcleo del sistema ('os')."
+  }
+}
